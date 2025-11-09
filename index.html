@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress & Player UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Wave Animation -->
+  <div class="e-card playing">
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+
+  <!-- Progress Card -->
+  <div class="max-w-sm mx-auto bg-white dark:bg-zinc-800 shadow-md rounded-lg overflow-hidden progress-card">
+    <div class="px-5 py-3 flex justify-between items-center">
+      <h3 class="text-zinc-900 dark:text-white text-lg">Progress</h3>
+      <svg stroke-width="2" stroke="currentColor" viewBox="0 0 24 24" fill="none"
+        class="h-6 w-6 text-zinc-900 dark:text-white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+          stroke-linejoin="round" stroke-linecap="round"></path>
+      </svg>
+    </div>
+    <div class="px-5 pb-5">
+      <p class="mb-2 text-sm text-zinc-600 dark:text-zinc-400">
+        File: lindaww
+      </p>
+      <div class="w-full bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+        <div style="width: 70%" class="bg-blue-600 h-2.5 rounded-full"></div>
+      </div>
+      <div class="flex justify-between items-center mt-3">
+        <span class="text-sm text-zinc-600 dark:text-zinc-400">70% Complete</span>
+        <button class="text-xs text-blue-600 hover:underline">Details</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile Card (Bottom Left) -->
+  <div class="profile-card">
+    <div class="flex items-center p-3 w-72 h-28 bg-white rounded-md shadow-lg">
+      <section
+        class="flex justify-center items-center w-14 h-14 rounded-full shadow-md bg-gradient-to-r from-[#F9C97C] to-[#A2E9C1] hover:from-[#C9A9E9] hover:to-[#7EE7FC] hover:cursor-pointer hover:scale-110 duration-300">
+        <svg viewBox="0 0 15 15" class="w-7 fill-gray-700">
+          <path
+            d="M7.5 0.875C5.49797 0.875 3.875 2.49797 3.875 4.5C3.875 6.15288 4.98124 7.54738 6.49373 7.98351C5.2997 8.12901 4.27557 8.55134 3.50407 9.31167C2.52216 10.2794 2.02502 11.72 2.02502 13.5999C2.02502 13.8623 2.23769 14.0749 2.50002 14.0749C2.76236 14.0749 2.97502 13.8623 2.97502 13.5999C2.97502 11.8799 3.42786 10.7206 4.17091 9.9883C4.91536 9.25463 6.02674 8.87499 7.49995 8.87499C8.97317 8.87499 10.0846 9.25463 10.8291 9.98831C11.5721 10.7206 12.025 11.8799 12.025 13.5999C12.025 13.8623 12.2376 14.0749 12.5 14.0749C12.7623 14.075 12.975 13.8623 12.975 13.6C12.975 11.72 12.4778 10.2794 11.4959 9.31166C10.7244 8.55135 9.70025 8.12903 8.50625 7.98352C10.0187 7.5474 11.125 6.15289 11.125 4.5C11.125 2.49797 9.50203 0.875 7.5 0.875ZM4.825 4.5C4.825 3.02264 6.02264 1.825 7.5 1.825C8.97736 1.825 10.175 3.02264 10.175 4.5C10.175 5.97736 8.97736 7.175 7.5 7.175C6.02264 7.175 4.825 5.97736 4.825 4.5Z">
+          </path>
+        </svg>
+      </section>
+
+      <section class="block border-l border-gray-300 m-3">
+        <div class="pl-3">
+          <h3 class="text-gray-600 font-semibold text-sm">Nama Kamu</h3>
+          <h3
+            class="bg-clip-text text-transparent bg-gradient-to-l from-[#005BC4] to-[#27272A] text-lg font-bold">Web
+            Developer</h3>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Music Player (Top Right) -->
+  <div class="audio-player">
+    <div class="album-cover"></div>
+    <div class="player-controls">
+      <div class="song-info">
+        <div class="song-title">My Song</div>
+        <p class="artist">Lindaa</p>
+      </div>
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+      <div class="buttons">
+        <button class="play-btn">▶️</button>
+        <button class="pause-btn">⏸️</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="player" src="https://files.catbox.moe/83kqa5.mp3"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

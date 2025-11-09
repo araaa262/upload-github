@@ -1,0 +1,12 @@
+{
+  "name": "progress-ui",
+  "version": "1.0.0",
+  "description": "UI with progress, background wave, profile, and music player",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
